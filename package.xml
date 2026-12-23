@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>flight_recorder</name>
+  <version>0.1.0</version>
+  <description>ROS 2 flight recorder for a balancing rod: break the sensor line, record, find the cause from the log.</description>
+  <maintainer email="57baek@gmail.com">57baek</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>builtin_interfaces</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ros2bag</exec_depend>
+  <exec_depend>rosbag2_py</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

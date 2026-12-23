@@ -1,0 +1,31 @@
+[workspace]
+name = "pendulum-ros2-flight-recorder"
+channels = ["https://prefix.dev/robostack-jazzy", "https://prefix.dev/conda-forge"]
+platforms = ["osx-arm64", "linux-64"]
+
+[dependencies]
+python = "3.12.*"
+ros-jazzy-ros-base = "*"
+colcon-common-extensions = "*"
+setuptools = "<80"
+numpy = ">=2.0"
+scipy = ">=1.11"
+matplotlib = ">=3.8"
+mujoco-python = ">=3.2"
+osqp = ">=1.0"
+pytest = "*"
+
+# the rod, the controllers and the MuJoCo model come from repo 1, at a fixed commit
+[pypi-dependencies]
+inverted-pendulum = { git = "https://github.com/57baek/inverted-pendulum-model.git", rev = "34187be" }
+
+[activation.env]
+ROS_AUTOMATIC_DISCOVERY_RANGE = "LOCALHOST"
+
+[tasks]
+build = "colcon build --base-paths . --packages-select flight_recorder --event-handlers console_direct-"
+fly = { cmd = "bash scripts/ros.sh ros2 launch flight_recorder flight.launch.py", depends-on = ["build"] }
+test = { cmd = "bash scripts/ros.sh python -m pytest -q tests", depends-on = ["build"] }
+sweep = { cmd = "bash scripts/ros.sh python scripts/delay_sweep.py", depends-on = ["build"] }
+blind = { cmd = "bash scripts/ros.sh python scripts/blind_test.py", depends-on = ["build"] }
+analyze = { cmd = "bash scripts/ros.sh python scripts/analyze.py", depends-on = ["build"] }
