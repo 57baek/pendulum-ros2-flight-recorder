@@ -63,7 +63,7 @@ flowchart LR
 
 **The delay limit.** For a small tilt on one hinge, with readings that arrive $T$ seconds late:
 
-$$I_p s^2 + b s - U_0 + (k_p + k_d s)\, e^{-sT} = 0$$
+$$I_p s^2 + b s - U_0 + (k_p + k_d s)\thinspace e^{-sT} = 0$$
 
 Shaking starts when $s = j\omega$, which gives
 
