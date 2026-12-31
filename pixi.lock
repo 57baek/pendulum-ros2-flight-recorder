@@ -523,7 +523,7 @@ environments:
       - conda: https://prefix.dev/robostack-jazzy/linux-64/ros2-visualization-msgs-5.3.8-np2py312h1bab3cf_25.conda
       - conda: https://prefix.dev/robostack-jazzy/linux-64/ros2-yaml-cpp-vendor-9.0.1-np2py312h1bab3cf_25.conda
       - conda: https://prefix.dev/robostack-jazzy/linux-64/ros2-zstd-vendor-0.26.11-np2py312h6a0d68b_25.conda
-      - pypi: git+https://github.com/57baek/inverted-pendulum-model.git?rev=34187be#34187be861bf496cd4a16414d27f5dff72885cdd
+      - pypi: git+https://github.com/57baek/inverted-pendulum-model.git?rev=d8a7ba9#d8a7ba92433bd0a589ab3812ce1599828e6f279c
       osx-arm64:
       - conda: https://prefix.dev/conda-forge/noarch/_python_abi3_support-1.0-hd8ed1ab_3.conda
       - conda: https://prefix.dev/conda-forge/noarch/absl-py-2.5.1-pyh5ded981_0.conda
@@ -969,7 +969,7 @@ environments:
       - conda: https://prefix.dev/robostack-jazzy/osx-arm64/ros2-visualization-msgs-5.3.8-np2py312haf4906a_21.conda
       - conda: https://prefix.dev/robostack-jazzy/osx-arm64/ros2-yaml-cpp-vendor-9.0.1-np2py312haf4906a_21.conda
       - conda: https://prefix.dev/robostack-jazzy/osx-arm64/ros2-zstd-vendor-0.26.11-np2py312haf4906a_21.conda
-      - pypi: git+https://github.com/57baek/inverted-pendulum-model.git?rev=34187be#34187be861bf496cd4a16414d27f5dff72885cdd
+      - pypi: git+https://github.com/57baek/inverted-pendulum-model.git?rev=d8a7ba9#d8a7ba92433bd0a589ab3812ce1599828e6f279c
 packages:
 - conda: https://prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
   build_number: 20
@@ -16717,7 +16717,7 @@ packages:
   run_exports: {}
   size: 26077
   timestamp: 1788268475878
-- pypi: git+https://github.com/57baek/inverted-pendulum-model.git?rev=34187be#34187be861bf496cd4a16414d27f5dff72885cdd
+- pypi: git+https://github.com/57baek/inverted-pendulum-model.git?rev=d8a7ba9#d8a7ba92433bd0a589ab3812ce1599828e6f279c
   name: inverted-pendulum
   version: 0.1.0
   requires_dist:
